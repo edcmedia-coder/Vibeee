@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background-color: #050510;
+  color: #ebebef;
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #262636;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b3b4c;
+}
+
+.vibeee-gradient {
+  background: radial-gradient(1200px 600px at 50% -10%, rgba(120, 80, 255, 0.25), transparent 60%),
+              radial-gradient(800px 500px at 90% 10%, rgba(80, 180, 255, 0.18), transparent 60%),
+              #050510;
+}
